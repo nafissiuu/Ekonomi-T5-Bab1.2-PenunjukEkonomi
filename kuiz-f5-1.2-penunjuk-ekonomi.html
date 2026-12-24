@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kuiz Penunjuk Ekonomi</title>
+<meta name="claude:search" content="Kuiz 10 soalan pilihan jawapan dan satu soalan KBAT tentang penunjuk ekonomi dalam Bahasa Melayu. Tema ungu gaya permainan kuiz, dengan pemasa, mata, muzik dan sijil.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{color-scheme:dark;background:#071033;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--blue:#1e6bff;--cyan:#22d3ee;--card:#0d1c52;--line:#2b4aa8;--h:Fredoka,system-ui,sans-serif;--n:'Space Grotesk',system-ui,sans-serif}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#f3f7ff;font:400 16px/1.5 'Nunito Sans',system-ui,sans-serif;background:#071033;overflow-x:hidden;overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--h);font-weight:600;line-height:1.15;margin:8px 0}
+#deco{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(60% 40% at 50% 0,#1e6bff45,transparent),linear-gradient(#ffffff09 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,#ffffff09 1px,transparent 1px) 0 0/40px 40px}
+#deco i{position:absolute;top:100%;border-radius:50%;background:#22d3ee55;animation:float linear infinite}@keyframes float{to{transform:translateY(-130vh)}}
+#deco b{position:absolute;width:var(--s);height:var(--s);border:2px solid #22d3ee22;animation:spin var(--d) ease-in-out infinite alternate}@keyframes spin{to{transform:translate(20px,-30px) rotate(90deg)}}
+main{max-width:600px;margin:auto;padding:16px}
+section{display:none}section.on{display:block;animation:in .45s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{opacity:0;transform:translateX(24px)}}
+.c{text-align:center}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:16px;box-shadow:0 6px 0 #040a24}
+button{font:700 1rem 'Nunito Sans',system-ui,sans-serif;color:#fff;border:0;border-radius:14px;cursor:pointer;touch-action:manipulation;transition:transform .12s,filter .12s}
+button:hover:enabled{filter:brightness(1.12);transform:translateY(-2px)}button:active:enabled{transform:translateY(4px)}
+:focus-visible{outline:3px solid #a5f3fc;outline-offset:2px}
+.au{min-height:44px;padding:8px 14px;font-size:.82rem;background:var(--card);border:1px solid var(--line)}
+.go{display:block;width:100%;min-height:56px;margin-top:16px;font:600 1.2rem var(--h);letter-spacing:.04em;background:var(--blue);box-shadow:0 6px 0 #0b3a99}
+input{font:600 1.05rem 'Nunito Sans',system-ui,sans-serif;width:100%;min-height:52px;padding:12px 16px;margin-top:8px;border-radius:12px;border:2px solid var(--line);background:#071033;color:#fff}
+.hero{text-align:center;padding-top:22px}
+.shapes{display:flex;justify-content:center;gap:12px}
+.shapes i{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;font-style:normal;animation:bob 2.4s ease-in-out infinite alternate}.shapes i:nth-child(even){animation-delay:-1.2s}@keyframes bob{to{transform:translateY(-8px) rotate(6deg)}}
+.hero h1{font-size:clamp(2.7rem,14vw,5rem);line-height:1;margin:22px 0 16px;text-shadow:0 5px 0 var(--blue),0 0 34px #22d3ee66}.hero h1 span{display:block}
+.sub{margin:0;font:500 .85rem var(--n);letter-spacing:.12em;color:#7ee8ff}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;list-style:none;padding:0;margin:22px 0 0}
+.info li{margin:0;padding:12px 4px;border-radius:14px;border:1px solid var(--line);background:#0a1744;font-size:.68rem;font-weight:700;letter-spacing:.06em;color:#b8ccf5}
+.info b{display:block;font:700 2rem/1.1 var(--n);color:#fff}
+#go{background:var(--cyan);color:#04163a;box-shadow:0 6px 0 #0e7490;animation:pulse 1.8s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 6px 0 #0e7490,0 0 30px var(--cyan)}}
+#best:empty{display:none}
+#play>.row{background:none;border:0;padding:0;box-shadow:none;margin-top:14px;gap:6px}
+#play>.row>span{flex:1;text-align:center;padding:8px 6px;border-radius:12px;background:var(--card);border:1px solid var(--line);font:700 .86rem var(--n);white-space:nowrap}
+.seg{display:flex;gap:4px;margin-top:10px}.seg i{flex:1;height:8px;border-radius:4px;background:#1a2c6b}.seg i.now{background:var(--cyan);box-shadow:0 0 10px var(--cyan)}.seg i.y{background:#2fd283}.seg i.x{background:#ff4d7d}
+#clock{position:relative;width:84px;height:84px;margin:14px auto 0}#clock svg{transform:rotate(-90deg)}#clock circle{fill:none;stroke-width:8;stroke:#1a2c6b}
+#clock #arc{stroke:var(--cyan);stroke-linecap:round;stroke-dasharray:213.6}
+#clock.low{animation:beat 1s infinite}#clock.low #arc{stroke:#ff4d7d}#clock.low b{color:#ff8fac}@keyframes beat{50%{transform:scale(1.08)}}
+#clock b{position:absolute;inset:0;display:grid;place-items:center;font:700 1.7rem var(--n)}
+#qt{background:#fff;color:#0a1645;border:0;box-shadow:0 6px 0 #8fb4ff;font-weight:700;font-size:clamp(1.15rem,4.8vw,1.4rem);line-height:1.4;padding:22px 18px}
+#opts{display:grid;gap:14px;margin-top:20px}
+.t{display:flex;gap:14px;align-items:center;min-width:0;min-height:68px;padding:12px 14px;text-align:left;line-height:1.35}
+.t span:first-child{flex:none;width:30px;text-align:center;font-size:1.5rem}
+.c0{background:#d01f4f;box-shadow:0 6px 0 #8a1233}.c1{background:#1363d6;box-shadow:0 6px 0 #0a3c85}.c2{background:#9c6200;box-shadow:0 6px 0 #633e00}.c3{background:#1f7a0c;box-shadow:0 6px 0 #124d05}
+.t:disabled{opacity:.35;cursor:default}.t.sel{opacity:1;outline:4px solid #fff}
+.t.ok{opacity:1;outline:4px solid #5affb0;animation:win .55s}@keyframes win{40%{transform:scale(1.05)}}
+.t.sel:not(.ok){outline:4px dashed #ffb3c4;animation:shake .4s}@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+#fb{animation:up .35s}#fb>b{display:block;font:600 1.35rem var(--h)}#fb.ok{border:2px solid #2fd283;background:#0a3a3f}#fb.bad{border:2px solid #ff4d7d;background:#361445}@keyframes up{from{opacity:0;transform:translateY(20px)}}
+#flash{position:fixed;inset:0;background:#ff1744;opacity:0;pointer-events:none}#flash.on{animation:fl .5s}@keyframes fl{30%{opacity:.35}}
+#pop{position:fixed;left:0;right:0;top:35%;z-index:5;text-align:center;font:600 2.1rem var(--h);opacity:0;pointer-events:none;text-shadow:0 0 22px var(--cyan),0 2px 8px #000}#pop.on{animation:pop 1.2s}@keyframes pop{20%{opacity:1;transform:scale(1.25)}75%{opacity:1;transform:scale(1)}}
+#ring{position:fixed;left:50%;top:40%;width:160px;height:160px;margin:-80px;border:6px solid var(--cyan);border-radius:50%;opacity:0;pointer-events:none;z-index:4}#ring.on{animation:ring .9s ease-out}@keyframes ring{from{opacity:1;transform:scale(.2)}to{opacity:0;transform:scale(2.5)}}
+.stars{font-size:2.6rem;color:var(--cyan)}
+#acc{position:relative;width:150px;height:150px;margin:14px auto}#acc svg{transform:rotate(-90deg)}#acc circle{fill:none;stroke-width:12;stroke:#1a2c6b}
+#acc #accarc{stroke:var(--cyan);stroke-linecap:round;stroke-dasharray:339.3;stroke-dashoffset:339.3;transition:stroke-dashoffset 1.2s ease-out}
+#acc div{position:absolute;inset:0;display:grid;place-content:center;font:700 2.1rem var(--n)}#acc small{display:block;font:600 .75rem 'Nunito Sans',sans-serif;color:#b8ccf5}
+.big{font:700 2.8rem var(--n)}#stat,.sum b{font-family:var(--n)}
+.badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.badges span{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;border-radius:16px;background:#0a1744;border:2px solid var(--cyan);font-weight:700;font-size:.82rem;line-height:1.3;animation:badge .6s backwards}
+.badges i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--blue);font-style:normal;font-size:1.4rem}@keyframes badge{from{opacity:0;transform:scale(.3) rotate(-20deg)}}
+.sum{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.sum b{text-align:right}
+#cert{width:100%;margin-top:16px;border-radius:12px}li{margin:10px 0}
+.conf{position:fixed;top:-15px;width:9px;height:14px;pointer-events:none;animation:fall 1.8s ease-in forwards}@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(min-width:700px){main{max-width:780px}#opts{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.conf{display:none}}
+</style><style>
+:root{--blue:#26890c;--cyan:#ffd43b;--card:#5b2ca8;--line:#ffffff33;--h:Montserrat,system-ui,sans-serif;--n:Montserrat,system-ui,sans-serif;background:#2a0f5c}
+body,button,input,textarea,#pop,#fb>b,.go{font-family:Montserrat,system-ui,sans-serif}
+body{font-weight:600;background:linear-gradient(160deg,#46178f,#1c0b3d) fixed #2a0f5c}
+#deco{background:none}#deco i{background:#ffffff14}#deco b{display:none}
+.logo{font-weight:900;font-size:clamp(2rem,10vw,2.8rem);text-align:center;margin:26px 0 6px;text-shadow:0 4px 0 #0004}.logo span{color:#ffd43b;display:block}
+.pill{background:#ffffff24;padding:6px 14px;border-radius:99px;font-size:.85rem}
+.glass{background:#fff;color:#1d1a2b;border:0;box-shadow:0 8px 0 #0004}
+input,textarea{background:#fff;color:#222;border:3px solid #ddd;border-radius:12px}
+textarea{width:100%;min-height:200px;padding:12px;margin-top:8px;font-size:1rem}
+#go{background:#26890c;color:#fff;box-shadow:0 5px 0 #175c06;animation:none}
+#play>.row{color:#fff}#play>.row>span{background:#ffffff29;border:0;border-radius:99px}
+.c0{background:#e21b3c}.c1{background:#1368ce}.c2{background:#a87500}.c3{background:#26890c}
+#qt{color:#111;font-weight:800;font-size:clamp(1rem,4.4vw,1.2rem);box-shadow:0 6px 0 #0004}
+.box{background:#f1eaff;border-radius:12px;padding:10px 14px;margin:10px 0;text-align:left;font-size:.92rem;font-weight:600}
+.box table{width:100%;border-collapse:collapse}.box th,.box td{text-align:left;padding:2px 4px}.box td+td,.box th+th{text-align:right}
+.seg i{background:#ffffff26}
+#acc circle{stroke:#eee}#acc #accarc{stroke:#46178f}#acc small{color:#555}.stars{color:#f5a300}
+.badges span{background:#f1eaff;border-color:#46178f}.badges i{background:#46178f}.sum{border-color:#ddd}
+#fb.ok{background:#e5f8e9;border:3px solid #26890c}#fb.bad{background:#ffe9ee;border:3px solid #e21b3c}
+</style></head><body>
+<div id="deco"></div><div id="flash"></div><div id="pop" aria-live="polite"></div><div id="ring"></div>
+<main>
+<div class="row"><button class="au" id="mb">🎵 Muzik: ON</button><button class="au" id="sb">🔊 Kesan bunyi: ON</button></div>
+<section id="start" class="on"><h1 class="logo">Kuiz <span>Penunjuk Ekonomi</span></h1><p class="c">Praktis SPM Bab 1.2</p><p class="c"><span class="pill">Disediakan oleh Nafis</span></p>
+<div class="glass"><label for="nm">Nama kamu</label><input id="nm" maxlength="30" autocomplete="off" placeholder="Taip nama di sini"><button class="go" id="go">Mula</button><p class="c">10 soalan pilihan jawapan + 1 soalan KBAT</p></div>
+<div class="glass"><h3 class="c">🏆 Ranking</h3><div id="rank10"></div></div></section>
+<section id="tut"><div class="glass"><h2 class="c">Cara bermain</h2><ul><li>Pilih satu jawapan. Jawapan tidak boleh ditukar.</li><li>45 saat setiap soalan. Lebih cepat, lebih banyak mata.</li><li>Betul berturut-turut: 2 = x1.2, 3 hingga 4 = x1.5, 5 ke atas = x2.</li><li>Salah atau masa tamat memutuskan combo.</li><li>Soalan KBAT di hujung: taip jawapan, tiada had masa, bernilai 6 markah.</li></ul><button class="go" id="ready">Faham, mula!</button></div></section>
+<section id="play">
+<div class="row glass"><span id="no"></span><span>⭐ <b id="pt">0</b></span><span id="xp"></span><span id="st"></span></div>
+<div class="seg" id="pb"></div>
+<div id="clock"><svg width="84" height="84"><circle cx="42" cy="42" r="34"/><circle id="arc" cx="42" cy="42" r="34"/></svg><b id="sec"></b></div>
+<div id="card"><div class="glass c" id="qt"></div><div id="opts"></div></div>
+<div class="glass" id="fb" aria-live="polite"></div>
+</section>
+<section id="kbat"><div class="glass"><span>KBAT • Menganalisis • 6 markah</span><h2>Terangkan tiga kesan inflasi yang mungkin wujud dalam sesebuah ekonomi.</h2><p>Beri 3 kesan, satu baris satu kesan, dan huraikan setiap satu (2 markah setiap kesan).</p><label for="ka">Jawapan kamu</label><textarea id="ka"></textarea><button class="go" id="ksend">Hantar jawapan</button></div></section>
+<section id="end">
+<div class="glass c"><h2 id="who"></h2><div class="stars" id="stars"></div><h2 id="rank"></h2><p id="msg"></p><div id="acc"><svg width="150" height="150"><circle cx="75" cy="75" r="54"/><circle id="accarc" cx="75" cy="75" r="54"/></svg><div><span><span id="accn">0</span>%</span><small>Markah</small></div></div><p id="ach"></p><div class="big"><span id="sc">0</span> mata</div><p id="stat"></p><p id="when"></p></div>
+<div class="glass c"><h3>Pencapaian khas</h3><div class="badges" id="badges"></div></div>
+<div class="glass"><h3 class="c">Ringkasan prestasi</h3><div id="sum"></div></div>
+<div class="glass"><h3>Jawapan KBAT</h3><p id="km"></p><p id="kr" style="white-space:pre-wrap"></p><details><summary>Skema jawapan buku (maksimum 6 markah, mana-mana 3 kesan)</summary><ul><li><b>Kos sara hidup meningkat</b> [1m]: kenaikan harga umum menyebabkan kuasa beli isi rumah merosot dan kos sara hidup meningkat [1m]</li><li><b>Taraf hidup merosot</b> [1m]: kenaikan harga menyebabkan kualiti dan kuantiti barang yang dimiliki semakin berkurang lalu menjejaskan kehidupan masyarakat [1m]</li><li><b>Pertumbuhan ekonomi</b> [1m]: semasa inflasi melampau, keuntungan firma berkurang kerana harga bahan mentah dan kos pengeluaran meningkat [1m]</li><li><b>Nilai wang merosot</b> [1m]: apabila inflasi meningkat, nilai wang dan kuasa beli masyarakat merosot [1m]</li></ul></details></div>
+<p class="c">📸 Screenshot skrin ini dan hantar kepada guru kamu sendiri</p>
+<img id="cert" alt="Sijil digital">
+<button class="go" id="dl">Download Certificate (PNG)</button><p class="c" id="dm"></p>
+<div id="rev"></div>
+<button class="go" id="again">Lihat ranking &amp; main semula</button>
+</section>
+</main>
+<script>
+// [soalan, [betul, salah, salah, salah], penerangan]
+const Q=[["Apakah kegunaan indeks harga pengguna (IHP)?", ["Mengukur harga purata barang dan perkhidmatan digunakan oleh isi rumah", "Mengukur perubahan harga dengan perubahan kuantiti", "Mengukur taraf hidup seseorang individu dan pendapatan per kapita", "Mengukur pendapatan benar yang diterima oleh seseorang individu"], "S1: IHP mengukur harga purata barang dan perkhidmatan yang digunakan isi rumah."], ["Pada tahun yang manakah negara X mengalami kadar inflasi tertinggi?<div class=\"box\"><table><tr><th>Tahun</th><th>IHP</th></tr><tr><td>2011</td><td>104</td></tr><tr><td>2012</td><td>108</td></tr><tr><td>2013</td><td>119</td></tr><tr><td>2014</td><td>122</td></tr></table></div>", ["Tahun 2013", "Tahun 2011", "Tahun 2012", "Tahun 2014"], "S2: Kadar inflasi 2012 = 3.8%, 2013 = 10.2%, 2014 = 2.5%."], ["<div class=\"box\">• Wujud apabila permintaan melebihi penawaran<br>• Wujud apabila semua faktor tenaga buruh dan bahan mentah telah digunakan secara penuh<br>• Wujud apabila bekalan wang dalam ekonomi bertambah</div>Apakah jenis inflasi di atas?", ["Inflasi tarikan permintaan", "Inflasi eksport", "Inflasi tolakan kos", "Inflasi tarikan penawaran"], "S4: Permintaan melebihi penawaran ialah ciri inflasi tarikan permintaan."], ["Yang manakah akan menyebabkan inflasi tarikan permintaan apabila ekonomi mencapai tingkat guna tenaga penuh?", ["Pertambahan dalam penawaran wang", "Kenaikan cukai jualan", "Kenaikan harga barang import", "Kenaikan dalam kos pengeluaran"], "S6: Penawaran wang bertambah menaikkan permintaan, tetapi pengeluaran sudah penuh."], ["Bagaimanakah kerajaan boleh mengatasi masalah pengangguran kitaran?", ["Melaksanakan dasar fiskal", "Melaksanakan pengecualian cukai", "Melaksanakan ekonomi terancang", "Melaksanakan dasar pelancongan"], "S11: Dasar fiskal, contohnya menambah perbelanjaan kerajaan dan menurunkan kadar cukai."], ["Yang manakah kesan pengangguran terhadap masalah sosial negara?<div class=\"box\">I Pendapatan negara merosot<br>II Pergaduhan dan konflik dalam keluarga<br>III Kehilangan kemahiran dan pengetahuan<br>IV Kadar kemiskinan dalam kalangan masyarakat menurun</div>", ["II dan III", "I dan II", "I dan IV", "III dan IV"], "S10: II dan III ialah kesan sosial. I kesan ekonomi, IV tidak benar."], ["<div class=\"box\"><table><tr><th>Butiran</th><th>RM juta</th></tr><tr><td>Perbelanjaan pengguna</td><td>5 000</td></tr><tr><td>Pembentukan modal tetap kasar</td><td>4 000</td></tr><tr><td>Perbelanjaan kerajaan</td><td>800</td></tr><tr><td>Eksport</td><td>6 000</td></tr><tr><td>Import</td><td>2 000</td></tr><tr><td>Perubahan inventori</td><td>3 500</td></tr></table></div>Hitungkan Keluaran Dalam Negara Kasar.", ["RM17 300 juta", "RM16 500 juta", "RM16 800 juta", "RM20 800 juta"], "S12: 5000 + 4000 + 3500 + 800 + (6000 − 2000) = RM17 300 juta."], ["Mengapakah penggunaan teknologi canggih penting dalam pertumbuhan ekonomi negara?<div class=\"box\">I Meningkatkan persaingan<br>II Memaksimumkan kebajikan<br>III Meningkatkan jumlah pengeluaran<br>IV Meningkatkan kecekapan pengeluaran</div>", ["III dan IV", "I dan II", "I dan IV", "II dan III"], "S15: Teknologi meningkatkan kecekapan dan jumlah pengeluaran."], ["<div class=\"box\">Malaysia yang kaya dengan sumber galian telah menggalakkan ramai pelabur menjalankan aktiviti perlombongan dalam negara. Hal ini telah memperkembangkan kegiatan ekonomi di negara Malaysia.</div>Yang manakah faktor yang menggalakkan pertumbuhan ekonomi?", ["Sumber alam semula jadi", "Kemajuan teknologi", "Sistem sosial dan sikap masyarakat", "Jumlah penduduk dan bekalan tenaga buruh"], "S17: Sumber galian ialah sumber alam semula jadi."], ["Apakah kesan pertumbuhan ekonomi?", ["Kadar pengangguran menurun", "Peluang pekerjaan menurun", "Perbelanjaan dan permintaan agregat menurun", "Taraf hidup dan kebajikan masyarakat menurun"], "S20: Kegiatan ekonomi berkembang, maka peluang kerja bertambah dan pengangguran turun."]];
+const $=id=>document.getElementById(id),T=45,KEY='kuizPE_best';
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let L,n,pts,xp,right,streak,wrong,who,ac,t0,timer,loop,beat,locked,last,dls,png,M=true,S=true;
+let mg,sg,next,times,res,maxs,fast,total,kb;
+window.claude?.use?.('downloads').then(d=>dls=d).catch(()=>{});
+function audio(){try{if(navigator.audioSession)navigator.audioSession.type='playback';if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();const c=ac.createDynamicsCompressor();c.threshold.value=-8;c.knee.value=6;c.ratio.value=8;c.connect(ac.destination);mg=ac.createGain();sg=ac.createGain();mg.connect(c);sg.connect(c);mg.gain.value=M?1.1:0;sg.gain.value=S?3:0}ac.resume()}catch(e){}}
+function tone(f,d,type,v,w=0,to,bus=sg,at){if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),t=(at??ac.currentTime)+w;o.type=type;o.frequency.setValueAtTime(f,t);if(to)o.frequency.exponentialRampToValueAtTime(to,t+d);g.gain.setValueAtTime(.001,t);g.gain.exponentialRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(bus);o.start(t);o.stop(t+d+.02)}
+function fx(a,type='triangle',w=0,gap=.09){if(!S||!ac)return;if(M&&a.length>1){const g=mg.gain,t=ac.currentTime;g.cancelScheduledValues(t);g.setTargetAtTime(.4,t,.02);g.setTargetAtTime(1.1,t+.7,.2)}a.forEach((f,i)=>tone(f,.18,type,.12,w+i*gap))}
+// muzik 116 BPM, kord Am F C G, dijadualkan ikut jam audio
+const CH=[[110,220,262,330],[87,175,220,262],[131,196,262,330],[98,196,247,294]];
+function note(k,at){const c=CH[(k/16|0)%4],p=(f,d,y,v,to)=>tone(f,d,y,v,0,to,mg,at);
+if(k%4==0)p(130,.16,'sine',.3,45);if(k%8==4)p(1800,.05,'square',.05,900);if(k%4==2)p(8000,.03,'square',.025);
+if([0,3,6,8,11,14].includes(k%16))p(c[0]*4,.18,'triangle',.14);
+if(k%16==0)c.slice(1).forEach(f=>p(f*2,1.8,'sine',.05));
+if(k%2==0)p(c[1+(k/2)%3]*2,.12,'triangle',.08)}
+function music(){clearInterval(loop);beat=0;next=0;loop=setInterval(()=>{if(!ac||ac.state!=='running')return;if(next<ac.currentTime)next=ac.currentTime+.05;while(next<ac.currentTime+.2){note(beat++,next);next+=15/116}},50)}
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)}
+function replay(el,c){el.classList.remove(c);el.offsetWidth;el.classList.add(c)}
+function confetti(k){for(let i=0;i<k;i++){const s=document.createElement('i');s.className='conf';s.style.cssText=`left:${Math.random()*97}%;background:hsl(${Math.random()*360},90%,62%);animation-delay:${Math.random()*.5}s`;document.body.append(s);setTimeout(()=>s.remove(),2500)}}
+function count(el,a,b){const s=performance.now();(function f(){const k=Math.min(1,(performance.now()-s)/800);el.textContent=Math.round(a+(b-a)*k);if(k<1)requestAnimationFrame(f)})()}
+const RK='kuizPE_rank',readRank=()=>{try{const r=JSON.parse(localStorage.getItem(RK));return Array.isArray(r)?r:[]}catch(e){return []}},esc=t=>t.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+function saveRank(){const k=who.toLowerCase(),r=readRank(),old=r.find(v=>v.who.toLowerCase()===k),n={who,tot:right+kb,pts};if(old&&(old.tot>n.tot||old.tot===n.tot&&old.pts>=n.pts))return;const list=r.filter(v=>v!==old).concat(n).sort((a,b)=>b.tot-a.tot||b.pts-a.pts).slice(0,50);try{localStorage.setItem(RK,JSON.stringify(list))}catch(e){}}
+function showBest(){const r=readRank();$('rank10').innerHTML=r.length?r.slice(0,10).map((v,i)=>`<div class="sum"><span>${['🥇','🥈','🥉'][i]||i+1+'.'} ${esc(v.who)}</span><b>${v.tot}/16 · ${v.pts} mata</b></div>`).join(''):'<p class="c">Belum ada markah. Jadi yang pertama!</p>'}
+function tutorial(){who=$('nm').value.trim();if(!who){$('nm').focus();$('nm').placeholder='Isi nama dulu';return}audio();fx([620]);show('tut')}
+function start(){if(!$('tut').classList.contains('on'))return;audio();fx([330,440,660,880],'square');["600 20px Montserrat","800 40px Montserrat"].forEach(f=>document.fonts?.load(f).catch(()=>{}));times=[];res=[];maxs=fast=kb=0;L=mix(Q.map(([q,o,e],k)=>({k,q,a:o[0],o:mix([...o]),e})));n=pts=xp=right=streak=0;wrong=[];$('pt').textContent=0;show('play');music();ask()}
+const mult=()=>streak>=5?2:streak>=3?1.5:streak>=2?1.2:1;
+function hud(){$('xp').textContent=`XP ${xp}`;$('st').textContent=`🔥 ${streak} (x${mult()})`}
+const remain=()=>Math.max(0,T-(performance.now()-t0)/1000);
+function ask(){const q=L[n];locked=false;last=0;$('no').textContent=`Soalan ${n+1}/10`;$('pb').innerHTML=Array.from({length:10},(_,i)=>`<i class="${i<n?(res[i].ok?'y':'x'):i==n?'now':''}"></i>`).join('');hud();$('qt').innerHTML=q.q;$('fb').hidden=true;$('opts').innerHTML='';
+q.o.forEach((o,i)=>{const b=document.createElement('button');b.className='t c'+i;b.innerHTML=`<span aria-hidden="true">${'▲◆●■'[i]}</span><span>${o}</span>`;b.onclick=()=>answer(i);$('opts').append(b)});
+const c=$('card');c.style.animation='none';c.offsetWidth;c.style.animation='in .4s';t0=performance.now();clearInterval(timer);timer=setInterval(tick,100);tick();scrollTo(0,0)}
+function tick(){const l=remain(),s=Math.ceil(l);$('sec').textContent=s;$('arc').style.strokeDashoffset=213.6*(1-l/T);$('clock').classList.toggle('low',l<=10);if(l<=10&&s&&s!==last){last=s;fx([1200],'square')}if(!l)answer(-1)}
+function answer(i){if(locked||(i>=0&&performance.now()-t0<300))return;locked=true;clearInterval(timer);const l=remain();if(!l)i=-1;const q=L[n],ok=q.o[i]===q.a,used=T-l;times.push(used);res.push({k:q.k,ok,out:i<0});
+[...$('opts').children].forEach((b,j)=>{b.disabled=true;if(j===i)b.classList.add('sel');if(q.o[j]===q.a)b.classList.add('ok')});
+let head;if(ok){streak++;right++;maxs=Math.max(maxs,streak);if(used<=10)fast++;const m=mult(),got=Math.round((500+l/T*500)*m);count($('pt'),pts,pts+got);pts+=got;xp+=Math.round(100*m);head=`✅ Betul! +${got} mata (x${m})`;confetti(70);fx([523,659,784]);
+if(streak>1){$('pop').textContent=`🔥 COMBO ${streak}! x${m}`;replay($('pop'),'on');replay($('ring'),'on');fx([784,988,1175,1568],'square',.3,.07)}}
+else{streak=0;head=i<0?'⏰ Masa tamat':'❌ Salah';wrong.push({q:q.q,y:i<0?'Tiada jawapan':q.o[i],a:q.a,e:q.e});replay($('flash'),'on');fx([220,165,110],'sawtooth',0,.14)}
+$('fb').className='glass '+(ok?'ok':'bad');$('pb').children[n].className=ok?'y':'x';hud();$('fb').innerHTML=`<b>${head}</b><p>Jawapan betul: <b>${q.a}</b></p><p>${q.e}</p><button class="go">${n<9?'Seterusnya':'Soalan KBAT'}</button>`;$('fb').hidden=false;
+const nx=$('fb').querySelector('button');nx.onclick=()=>{nx.onclick=null;++n<10?ask():kbat()};$('fb').scrollIntoView({block:'nearest',behavior:'smooth'})}
+function draw(stars,rank){const c=document.createElement('canvas');c.width=2400;c.height=1700;const x=c.getContext('2d');x.scale(2,2);
+const box=(a,b,w,h,col)=>{x.fillStyle=col;x.fillRect(a,b,w,h)};box(0,0,1200,850,'#2a0f5c');
+for(let i=40;i<1200;i+=40){box(i,0,1,850,'#ffffff0a');if(i<850)box(0,i,1200,1,'#ffffff0a')}
+box(0,0,1200,14,'#ffd43b');box(0,836,1200,14,'#ffd43b');x.strokeStyle='#ffd43b';x.lineWidth=3;x.strokeRect(36,40,1128,770);x.textAlign='center';
+const t=(v,y,z,col='#fff',font='Montserrat',cx=600,max=1000)=>{x.fillStyle=col;do x.font=`700 ${z}px ${font},sans-serif`;while(x.measureText(v).width>max&&--z>12);x.fillText(v,cx,y)},H='Montserrat',N='Montserrat',d=new Date();
+['▲','◆','●','■'].forEach((v,i)=>t(v,112,30,['#ff4d7d','#3b8bff','#ffc233','#2fd283'][i],'sans-serif',528+i*48,40));
+t('SIJIL PENCAPAIAN',180,56,'#fff',H);t('PENUNJUK EKONOMI  |  EKONOMI TINGKATAN 5, BAB 1.2',222,19,'#e3d5ff',N);
+t('Dengan ini diberikan kepada',278,22,'#e3d5ff');t(who,350,66,'#fff',H);box(350,374,500,4,'#ffd43b');t(rank,426,38,'#ffd43b',H);t(stars,478,42,'#ffd43b','sans-serif');
+[[pts,'MATA'],[Math.round((right+kb)/16*100)+'%','PERATUS'],[(right+kb)+'/16','MARKAH']].forEach(([v,l],i)=>{const cx=330+i*270;box(cx-120,505,240,112,'#46178f');box(cx-120,505,240,4,'#ffd43b');t(v,567,44,'#fff',N,cx,220);t(l,598,15,'#e3d5ff',N,cx,220)});
+t(`Masa menjawab: ${total}`,662,20,'#e3d5ff');t(`Tarikh: ${d.toLocaleDateString('ms-MY')}   •   Masa: ${d.toLocaleTimeString('ms-MY')}`,695,20,'#e3d5ff');
+t('Nafis',755,30,'#fff',H);t('Disediakan oleh',783,15,'#e3d5ff');return c}
+function kbat(){clearInterval(timer);$('ka').value='';show('kbat')}
+$('ksend').onclick=()=>{const v=$('ka').value.trim();if(!v){$('ka').focus();$('ka').placeholder='Tulis jawapan dulu';return}if($('kbat').classList.contains('on')){$('kr').textContent=v;const [m,list]=grade(v);kb=m;pts+=m*500;$('km').innerHTML=`<b>Markah KBAT: ${m}/6</b><br>`+(list.length?list.map(([n,k])=>`✅ ${n} (${k}m)`).join('<br>'):'❌ Tiada kesan yang tepat.')+'<br><small>Disemak automatik ikut kata kunci. Cikgu boleh semak semula.</small>';end()}};
+const EF=[['Kos sara hidup meningkat','kos (sara )?(hidup|kehidupan)|sara hidup|perbelanjaan',1],['Taraf hidup merosot','taraf (ke)?hidup(an)?|kualiti (ke)?hidup(an)?|kebajikan',0],['Nilai wang / kuasa beli merosot','nilai(?! eksport| import)|kuasa beli|pendapatan (se)?benar',0],['Tabungan berkurang','tabungan|simpanan|menabung|menyimpan',0],['Daya saing eksport merosot','daya saing|eksport',0],['Pertumbuhan ekonomi terjejas','pertumbuhan ekonomi|untung|pelaburan',0],['Pengangguran menurun','pengangguran',0],['Pengangguran menurun','peluang (pe)?kerja(an)?',1],['Kadar faedah meningkat','kadar faedah',1]];
+const UP='ningkat|naik|inggi|mahal|tambah|lambung',DOWN='urun|rosot|urang|rendah|jatuh|usut|lemah|ecil|terjejas|perlahan|lembap|susah|sukar';
+function near(c,S,up){const D=up?UP:DOWN,O=up?DOWN:UP,gap=k=>`(?:(?!${O}|tidak|tak |bukan).){0,${k}}?`;
+for(const r of [`(?:${S})${gap(30)}(?:${D})`,`(?:${D})${gap(20)}(?:${S})`]){const m=new RegExp(r).exec(c);if(m&&!/(tidak|tak|bukan) \w*$/.test(c.slice(0,m.index)))return m.index}return -1}
+function grade(text){const sen=text.toLowerCase().replace(/duit/g,'wang').replace(/[^\S\n]+/g,' ').split(/[\n.;!?]+/).map(x=>x.trim()).filter(Boolean);
+const hits=sen.map(x=>{let off=0,h=[];x.split(/(,| dan | serta | tetapi | manakala )/).forEach((p,j)=>{if(j%2==0)EF.forEach(([name,S,up])=>{const k=near(p,S,up);if(k>=0)h.push([off+k,name])});off+=p.length});
+h.sort((a,b)=>a[0]-b[0]);const c=x.search(/\b(kerana|sebab|disebabkan)\b/);return c>=0&&h.some(v=>v[0]<c)?h.filter(v=>v[0]<c):h});
+const got={};hits.forEach((h,i)=>{const x=sen[i],more=/kerana|sebab|apabila|maka|lalu|akibat/.test(x)||(h.length==1&&(x.split(' ').length>=9||(sen[i+1]&&!hits[i+1].length&&sen[i+1].split(' ').length>=4)));h.forEach(([,n])=>got[n]=Math.max(got[n]||0,more?2:1))});
+const best=Object.entries(got).sort((a,b)=>b[1]-a[1]).slice(0,3);return [best.reduce((a,v)=>a+v[1],0),best]}
+const TOP=['IHP','Inflasi','Pengangguran','KDNK','Pertumbuhan Ekonomi'];
+function extras(sec){const out=res.filter(r=>r.out).length,b=[];
+if(right==10&&kb==6)b.push('🏆 Skor Sempurna');if(maxs>=5)b.push('⚡ Combo 5');else if(maxs>=3)b.push('🔥 Combo 3');if(fast>=5)b.push('🚀 Pantas: 5 betul dalam 10 saat');if(!out)b.push('⏱️ Tepat Masa');if(!b.length)b.push('🎯 Tamat Kuiz');
+$('badges').innerHTML=b.map((v,i)=>{const [ic,...w]=v.split(' ');return `<span style="animation-delay:${i*.15}s"><i>${ic}</i>${w.join(' ')}</span>`}).join('');
+$('sum').innerHTML=[['KBAT',kb+'/6 markah'],['Masa keseluruhan',total],['Purata setiap soalan',(sec/10).toFixed(1)+' saat'],['Combo tertinggi',maxs],['Salah / masa tamat',`${10-right-out} / ${out}`]].map(([a,v])=>`<div class="sum"><span>${a}</span><b>${v}</b></div>`).join('')}
+function end(){clearInterval(loop);show('end');const tot=right+kb,pc=Math.round(tot/16*100),stars='★'.repeat(pc>=90?3:pc>=70?2:pc>=50?1:0).padEnd(3,'☆'),when=new Date().toLocaleString('ms-MY');
+const [rank,msg]=right==10?['Economic Master','Hebat! Semua soalan pilihan jawapan betul.']:right==9?['Economic Champion','Hebat! Tinggal satu saja lagi untuk sempurna.']:right>=7?['Economic Expert','Syabas! Prestasi kamu sangat baik.']:right>=4?['Economic Learner','Usaha yang baik. Semak jawapan dan cuba lagi!']:['Economic Beginner','Jangan putus asa. Ulang kaji slides dan cuba lagi!'];
+$('who').textContent=who;$('stars').textContent=stars;$('rank').textContent=rank;$('msg').textContent=msg;$('ach').textContent=right==10?'🏆 Achievement dibuka: Perfect Score 10/10':'';$('stat').textContent=`${pc}% | ${tot}/16 markah | XP ${xp}`;$('when').textContent='Masa tamat: '+when;$('dm').textContent='';count($('sc'),0,pts);count($('accn'),0,pc);$('accarc').style.strokeDashoffset=339.3;setTimeout(()=>$('accarc').style.strokeDashoffset=339.3*(1-pc/100),80);
+saveRank();
+clearInterval(timer);const sec=times.reduce((a,v)=>a+v,0),r=Math.round(sec);total=`${r/60|0} min ${r%60} saat`;extras(sec);png=draw(stars,rank);$('cert').src=png.toDataURL('image/png');
+$('rev').innerHTML=wrong.length?wrong.map(w=>`<div class="glass"><b>${w.q}</b><p>❌ ${w.y}<br>✅ ${w.a}</p><small>${w.e}</small></div>`).join(''):'<p class="c">Tiada jawapan salah. 🎉</p>';
+confetti(160);fx([523,659,784,1047,784,1047,1319],'square',0,.13)}
+$('dl').onclick=()=>png.toBlob(async data=>{const filename='sijil-penunjuk-ekonomi.png',hold='Tekan lama pada gambar sijil untuk simpan.';
+try{if(window.claude?.use){if(!dls){$('dm').textContent=hold;return}await dls.save({filename,data})}else{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;document.body.append(a);a.click();a.remove()}$('dm').textContent='Jika fail tak muncul, '+hold.toLowerCase()}catch(e){$('dm').textContent=hold}});
+$('go').onclick=tutorial;$('ready').onclick=start;$('nm').onkeydown=e=>{if(e.key==='Enter')tutorial()};
+$('again').onclick=()=>{$('nm').value='';showBest();show('start')};
+$('mb').onclick=()=>{M=!M;$('mb').textContent='🎵 Muzik: '+(M?'ON':'OFF');if(mg){mg.gain.cancelScheduledValues(0);mg.gain.value=M?1.1:0}};
+$('sb').onclick=()=>{S=!S;$('sb').textContent='🔊 Kesan bunyi: '+(S?'ON':'OFF');if(sg)sg.gain.value=S?3:0};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.id!=='go'&&b.id!=='ready'&&!b.classList.contains('t')){audio();fx([620])}});
+document.addEventListener('pointerdown',()=>{if(ac&&ac.state!=='running')ac.resume()});
+document.onvisibilitychange=()=>{if(ac)document.hidden?ac.suspend():ac.resume()};
+for(let i=0;i<10;i++){const p=document.createElement('i'),s=4+Math.random()*6;p.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;animation-duration:${18+Math.random()*22}s;animation-delay:-${Math.random()*30}s`;$('deco').append(p)}
+for(let i=0;i<4;i++){const h=document.createElement('b');h.style.cssText=`--s:${30+i*9}px;--d:${12+i*2}s;left:${i*37%90}%;top:${i*23%90}%;border-radius:${i%3==1?'50%':'8px'};${i%3?'':'clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)'}`;$('deco').append(h)}
+showBest();
+</script></body></html>

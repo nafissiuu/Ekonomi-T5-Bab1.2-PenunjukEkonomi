@@ -91,8 +91,7 @@ textarea{width:100%;min-height:200px;padding:12px;margin-top:8px;font-size:1rem}
 <main>
 <div class="row"><button class="au" id="mb">🎵 Muzik: ON</button><button class="au" id="sb">🔊 Kesan bunyi: ON</button></div>
 <section id="start" class="on"><h1 class="logo">Kuiz <span>Penunjuk Ekonomi</span></h1><p class="c">Praktis SPM Bab 1.2</p><p class="c"><span class="pill">Disediakan oleh Nafis</span></p>
-<div class="glass"><label for="nm">Nama kamu</label><input id="nm" maxlength="30" autocomplete="off" placeholder="Taip nama di sini"><button class="go" id="go">Mula</button><p class="c">10 soalan pilihan jawapan + 1 soalan KBAT</p></div>
-<div class="glass"><h3 class="c">🏆 Ranking</h3><div id="rank10"></div></div></section>
+<div class="glass"><label for="nm">Nama kamu</label><input id="nm" maxlength="30" autocomplete="off" placeholder="Taip nama di sini"><button class="go" id="go">Mula</button><p class="c">10 soalan pilihan jawapan + 1 soalan KBAT</p></div></section>
 <section id="tut"><div class="glass"><h2 class="c">Cara bermain</h2><ul><li>Pilih satu jawapan. Jawapan tidak boleh ditukar.</li><li>45 saat setiap soalan. Lebih cepat, lebih banyak mata.</li><li>Betul berturut-turut: 2 = x1.2, 3 hingga 4 = x1.5, 5 ke atas = x2.</li><li>Salah atau masa tamat memutuskan combo.</li><li>Soalan KBAT di hujung: taip jawapan, tiada had masa, bernilai 6 markah.</li></ul><button class="go" id="ready">Faham, mula!</button></div></section>
 <section id="play">
 <div class="row glass"><span id="no"></span><span>⭐ <b id="pt">0</b></span><span id="xp"></span><span id="st"></span></div>
@@ -111,7 +110,7 @@ textarea{width:100%;min-height:200px;padding:12px;margin-top:8px;font-size:1rem}
 <img id="cert" alt="Sijil digital">
 <button class="go" id="dl">Download Certificate (PNG)</button><p class="c" id="dm"></p>
 <div id="rev"></div>
-<button class="go" id="again">Lihat ranking &amp; main semula</button>
+<button class="go" id="again">Main semula</button>
 </section>
 </main>
 <script>
@@ -137,9 +136,6 @@ function show(id){document.querySelectorAll('section').forEach(s=>s.classList.to
 function replay(el,c){el.classList.remove(c);el.offsetWidth;el.classList.add(c)}
 function confetti(k){for(let i=0;i<k;i++){const s=document.createElement('i');s.className='conf';s.style.cssText=`left:${Math.random()*97}%;background:hsl(${Math.random()*360},90%,62%);animation-delay:${Math.random()*.5}s`;document.body.append(s);setTimeout(()=>s.remove(),2500)}}
 function count(el,a,b){const s=performance.now();(function f(){const k=Math.min(1,(performance.now()-s)/800);el.textContent=Math.round(a+(b-a)*k);if(k<1)requestAnimationFrame(f)})()}
-const RK='kuizPE_rank',readRank=()=>{try{const r=JSON.parse(localStorage.getItem(RK));return Array.isArray(r)?r:[]}catch(e){return []}},esc=t=>t.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
-function saveRank(){const k=who.toLowerCase(),r=readRank(),old=r.find(v=>v.who.toLowerCase()===k),n={who,tot:right+kb,pts};if(old&&(old.tot>n.tot||old.tot===n.tot&&old.pts>=n.pts))return;const list=r.filter(v=>v!==old).concat(n).sort((a,b)=>b.tot-a.tot||b.pts-a.pts).slice(0,50);try{localStorage.setItem(RK,JSON.stringify(list))}catch(e){}}
-function showBest(){const r=readRank();$('rank10').innerHTML=r.length?r.slice(0,10).map((v,i)=>`<div class="sum"><span>${['🥇','🥈','🥉'][i]||i+1+'.'} ${esc(v.who)}</span><b>${v.tot}/16 · ${v.pts} mata</b></div>`).join(''):'<p class="c">Belum ada markah. Jadi yang pertama!</p>'}
 function tutorial(){who=$('nm').value.trim();if(!who){$('nm').focus();$('nm').placeholder='Isi nama dulu';return}audio();fx([620]);show('tut')}
 function start(){if(!$('tut').classList.contains('on'))return;audio();fx([330,440,660,880],'square');["600 20px Montserrat","800 40px Montserrat"].forEach(f=>document.fonts?.load(f).catch(()=>{}));times=[];res=[];maxs=fast=kb=0;L=mix(Q.map(([q,o,e],k)=>({k,q,a:o[0],o:mix([...o]),e})));n=pts=xp=right=streak=0;wrong=[];$('pt').textContent=0;show('play');music();ask()}
 const mult=()=>streak>=5?2:streak>=3?1.5:streak>=2?1.2:1;
@@ -186,14 +182,14 @@ $('sum').innerHTML=[['KBAT',kb+'/6 markah'],['Masa keseluruhan',total],['Purata 
 function end(){clearInterval(loop);show('end');const tot=right+kb,pc=Math.round(tot/16*100),stars='★'.repeat(pc>=90?3:pc>=70?2:pc>=50?1:0).padEnd(3,'☆'),when=new Date().toLocaleString('ms-MY');
 const [rank,msg]=right==10?['Economic Master','Hebat! Semua soalan pilihan jawapan betul.']:right==9?['Economic Champion','Hebat! Tinggal satu saja lagi untuk sempurna.']:right>=7?['Economic Expert','Syabas! Prestasi kamu sangat baik.']:right>=4?['Economic Learner','Usaha yang baik. Semak jawapan dan cuba lagi!']:['Economic Beginner','Jangan putus asa. Ulang kaji slides dan cuba lagi!'];
 $('who').textContent=who;$('stars').textContent=stars;$('rank').textContent=rank;$('msg').textContent=msg;$('ach').textContent=right==10?'🏆 Achievement dibuka: Perfect Score 10/10':'';$('stat').textContent=`${pc}% | ${tot}/16 markah | XP ${xp}`;$('when').textContent='Masa tamat: '+when;$('dm').textContent='';count($('sc'),0,pts);count($('accn'),0,pc);$('accarc').style.strokeDashoffset=339.3;setTimeout(()=>$('accarc').style.strokeDashoffset=339.3*(1-pc/100),80);
-saveRank();
+
 clearInterval(timer);const sec=times.reduce((a,v)=>a+v,0),r=Math.round(sec);total=`${r/60|0} min ${r%60} saat`;extras(sec);png=draw(stars,rank);$('cert').src=png.toDataURL('image/png');
 $('rev').innerHTML=wrong.length?wrong.map(w=>`<div class="glass"><b>${w.q}</b><p>❌ ${w.y}<br>✅ ${w.a}</p><small>${w.e}</small></div>`).join(''):'<p class="c">Tiada jawapan salah. 🎉</p>';
 confetti(160);fx([523,659,784,1047,784,1047,1319],'square',0,.13)}
 $('dl').onclick=()=>png.toBlob(async data=>{const filename='sijil-penunjuk-ekonomi.png',hold='Tekan lama pada gambar sijil untuk simpan.';
 try{if(window.claude?.use){if(!dls){$('dm').textContent=hold;return}await dls.save({filename,data})}else{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;document.body.append(a);a.click();a.remove()}$('dm').textContent='Jika fail tak muncul, '+hold.toLowerCase()}catch(e){$('dm').textContent=hold}});
 $('go').onclick=tutorial;$('ready').onclick=start;$('nm').onkeydown=e=>{if(e.key==='Enter')tutorial()};
-$('again').onclick=()=>{$('nm').value='';showBest();show('start')};
+$('again').onclick=()=>{$('nm').value='';show('start')};
 $('mb').onclick=()=>{M=!M;$('mb').textContent='🎵 Muzik: '+(M?'ON':'OFF');if(mg){mg.gain.cancelScheduledValues(0);mg.gain.value=M?1.1:0}};
 $('sb').onclick=()=>{S=!S;$('sb').textContent='🔊 Kesan bunyi: '+(S?'ON':'OFF');if(sg)sg.gain.value=S?3:0};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.id!=='go'&&b.id!=='ready'&&!b.classList.contains('t')){audio();fx([620])}});
@@ -201,5 +197,4 @@ document.addEventListener('pointerdown',()=>{if(ac&&ac.state!=='running')ac.resu
 document.onvisibilitychange=()=>{if(ac)document.hidden?ac.suspend():ac.resume()};
 for(let i=0;i<10;i++){const p=document.createElement('i'),s=4+Math.random()*6;p.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;animation-duration:${18+Math.random()*22}s;animation-delay:-${Math.random()*30}s`;$('deco').append(p)}
 for(let i=0;i<4;i++){const h=document.createElement('b');h.style.cssText=`--s:${30+i*9}px;--d:${12+i*2}s;left:${i*37%90}%;top:${i*23%90}%;border-radius:${i%3==1?'50%':'8px'};${i%3?'':'clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)'}`;$('deco').append(h)}
-showBest();
 </script></body></html>
